@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "20241930055_AndersSantos_WebApiPacientes": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
